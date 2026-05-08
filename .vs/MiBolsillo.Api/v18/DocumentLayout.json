@@ -1,0 +1,437 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\controllers\\presupuestocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:controllers\\presupuestocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\services\\implements\\presupuestoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:services\\implements\\presupuestoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\services\\interfaces\\ipresupuestoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:services\\interfaces\\ipresupuestoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\query\\implementations\\presupuestoquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:query\\implementations\\presupuestoquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\query\\interfaces\\ipresupuestoquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:query\\interfaces\\ipresupuestoquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\services\\implements\\categoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:services\\implements\\categoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\services\\interfaces\\icategoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:services\\interfaces\\icategoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\query\\implementations\\categoriaquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:query\\implementations\\categoriaquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\query\\interfaces\\icategoriaquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:query\\interfaces\\icategoriaquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\controllers\\transaccioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:controllers\\transaccioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\services\\implements\\transaccionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:services\\implements\\transaccionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\services\\interfaces\\itransaccionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:services\\interfaces\\itransaccionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\query\\implementations\\transaccionquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:query\\implementations\\transaccionquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\query\\interfaces\\itransaccionquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:query\\interfaces\\itransaccionquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\models\\transaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:models\\transaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\services\\interfaces\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:services\\interfaces\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\query\\interfaces\\iusuarioquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:query\\interfaces\\iusuarioquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\query\\implementations\\usuarioquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:query\\implementations\\usuarioquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\services\\implements\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:services\\implements\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|c:\\users\\user\\onedrive\\desktop\\universidad\\software 4\\mibolsillo\\mibolsillo\\mibolsillo.api\\models\\presupuesto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B855CCF7-1B8E-3B94-67CE-0B8C0C4AF3E1}|MiBolsillo.Api.csproj|solutionrelative:models\\presupuesto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPresupuestoService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Interfaces\\IPresupuestoService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IPresupuestoService.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Interfaces\\IPresupuestoService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IPresupuestoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T22:31:24.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAuwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T23:56:51.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PresupuestoService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Implements\\PresupuestoService.cs",
+              "RelativeDocumentMoniker": "Services\\Implements\\PresupuestoService.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Implements\\PresupuestoService.cs",
+              "RelativeToolTip": "Services\\Implements\\PresupuestoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T22:31:54.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PresupuestoQuery.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Implementations\\PresupuestoQuery.cs",
+              "RelativeDocumentMoniker": "Query\\Implementations\\PresupuestoQuery.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Implementations\\PresupuestoQuery.cs",
+              "RelativeToolTip": "Query\\Implementations\\PresupuestoQuery.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T22:30:55.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPresupuestoQuery.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Interfaces\\IPresupuestoQuery.cs",
+              "RelativeDocumentMoniker": "Query\\Interfaces\\IPresupuestoQuery.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Interfaces\\IPresupuestoQuery.cs",
+              "RelativeToolTip": "Query\\Interfaces\\IPresupuestoQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T22:30:36.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoriaController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Controllers\\CategoriaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoriaController.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Controllers\\CategoriaController.cs",
+              "RelativeToolTip": "Controllers\\CategoriaController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T22:21:29.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PresupuestoController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Controllers\\PresupuestoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PresupuestoController.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Controllers\\PresupuestoController.cs",
+              "RelativeToolTip": "Controllers\\PresupuestoController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T22:32:26.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CategoriaService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Implements\\CategoriaService.cs",
+              "RelativeDocumentMoniker": "Services\\Implements\\CategoriaService.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Implements\\CategoriaService.cs",
+              "RelativeToolTip": "Services\\Implements\\CategoriaService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T22:20:58.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ICategoriaService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Interfaces\\ICategoriaService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ICategoriaService.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Interfaces\\ICategoriaService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ICategoriaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T22:20:30.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CategoriaQuery.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Implementations\\CategoriaQuery.cs",
+              "RelativeDocumentMoniker": "Query\\Implementations\\CategoriaQuery.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Implementations\\CategoriaQuery.cs",
+              "RelativeToolTip": "Query\\Implementations\\CategoriaQuery.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T22:19:42.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICategoriaQuery.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Interfaces\\ICategoriaQuery.cs",
+              "RelativeDocumentMoniker": "Query\\Interfaces\\ICategoriaQuery.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Interfaces\\ICategoriaQuery.cs",
+              "RelativeToolTip": "Query\\Interfaces\\ICategoriaQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T22:19:09.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TransaccionController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Controllers\\TransaccionController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TransaccionController.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Controllers\\TransaccionController.cs",
+              "RelativeToolTip": "Controllers\\TransaccionController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T21:57:20.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TransaccionService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Implements\\TransaccionService.cs",
+              "RelativeDocumentMoniker": "Services\\Implements\\TransaccionService.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Implements\\TransaccionService.cs",
+              "RelativeToolTip": "Services\\Implements\\TransaccionService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T21:56:38.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ITransaccionService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Interfaces\\ITransaccionService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ITransaccionService.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Interfaces\\ITransaccionService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ITransaccionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T21:56:06.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TransaccionQuery.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Implementations\\TransaccionQuery.cs",
+              "RelativeDocumentMoniker": "Query\\Implementations\\TransaccionQuery.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Implementations\\TransaccionQuery.cs",
+              "RelativeToolTip": "Query\\Implementations\\TransaccionQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T21:55:28.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ITransaccionQuery.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Interfaces\\ITransaccionQuery.cs",
+              "RelativeDocumentMoniker": "Query\\Interfaces\\ITransaccionQuery.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Interfaces\\ITransaccionQuery.cs",
+              "RelativeToolTip": "Query\\Interfaces\\ITransaccionQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T21:54:50.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\WeatherForecast.cs",
+              "RelativeToolTip": "WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T00:38:53.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IUsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Interfaces\\IUsuarioService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IUsuarioService.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Interfaces\\IUsuarioService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IUsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T00:28:34.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Implements\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "Services\\Implements\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Services\\Implements\\UsuarioService.cs",
+              "RelativeToolTip": "Services\\Implements\\UsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T00:06:47.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IUsuarioQuery.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Interfaces\\IUsuarioQuery.cs",
+              "RelativeDocumentMoniker": "Query\\Interfaces\\IUsuarioQuery.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Interfaces\\IUsuarioQuery.cs",
+              "RelativeToolTip": "Query\\Interfaces\\IUsuarioQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T00:17:02.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-29T00:11:40.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T00:09:35.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Transaccion.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Models\\Transaccion.cs",
+              "RelativeDocumentMoniker": "Models\\Transaccion.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Models\\Transaccion.cs",
+              "RelativeToolTip": "Models\\Transaccion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T00:09:27.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Presupuesto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Models\\Presupuesto.cs",
+              "RelativeDocumentMoniker": "Models\\Presupuesto.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Models\\Presupuesto.cs",
+              "RelativeToolTip": "Models\\Presupuesto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T00:09:06.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Models\\Categoria.cs",
+              "RelativeToolTip": "Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T00:08:29.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UsuarioQuery.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Implementations\\UsuarioQuery.cs",
+              "RelativeDocumentMoniker": "Query\\Implementations\\UsuarioQuery.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Desktop\\UNIVERSIDAD\\SOFTWARE 4\\MiBolsillo\\MiBolsillo\\MiBolsillo.Api\\Query\\Implementations\\UsuarioQuery.cs",
+              "RelativeToolTip": "Query\\Implementations\\UsuarioQuery.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T23:57:16.902Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
